@@ -39,7 +39,7 @@ header.on{box-shadow:0 8px 28px #1a03094d}
 header .in{display:flex;align-items:center;gap:28px;min-height:72px}
 .brand{display:flex;align-items:center;gap:12px;font:600 27px/1 var(--head);text-decoration:none;margin-inline-end:auto;white-space:nowrap}
 .brand svg{width:34px;flex:none}
-nav{display:flex;gap:26px}nav a{text-decoration:none;font-size:16px;padding:10px 0;background:linear-gradient(var(--brass),var(--brass)) 100% 85%/0 2px no-repeat;transition:background-size .3s}
+nav{display:flex;gap:26px;white-space:nowrap}header .btn{white-space:nowrap}nav a{text-decoration:none;font-size:16px;padding:10px 0;background:linear-gradient(var(--brass),var(--brass)) 100% 85%/0 2px no-repeat;transition:background-size .3s}
 nav a:hover,nav a.cur{background-size:100% 2px}
 header .btn{min-height:44px;padding:4px 20px;font-size:16px}
 #menu{display:none;width:46px;height:46px;background:none;border:1px solid #ffffff55;border-radius:6px;padding:0;place-items:center}
@@ -143,7 +143,7 @@ footer h3{color:var(--onox);margin-bottom:8px}footer a{display:inline-block;padd
 footer .end{grid-column:1/-1;border-top:1px solid #ffffff26;padding-top:20px;font-size:15px;max-width:none}
 .dock{display:none}
 
-@media(max-width:1000px){
+@media(max-width:1120px){
 #menu{display:grid;align-content:center}header .btn{display:none}
 nav{display:none;position:absolute;top:72px;inset-inline:0;background:var(--ox);flex-direction:column;gap:0;padding:4px max(5vw,16px) 20px;box-shadow:0 20px 28px #1a030966}
 nav.open{display:flex}nav a{padding:13px 0;font-size:18px;border-bottom:1px solid #ffffff22;background:none}}
