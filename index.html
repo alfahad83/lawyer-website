@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>مكتب الحُجّة للمحاماة</title>
+<meta name="claude:search" content="Arabic right-to-left law firm website template. Visitors explore practice areas on a shelf of leather law books, tick off the documents each case needs, estimate an appeal deadline, and prepare a consultation request as a WhatsApp message. Oxblood and brass look with an interactive 3D scales of justice. Also: lawyer landing page, attorney site, موقع محامي.">
+<meta name="description" content="مكتب محاماة يترافع أمام المحاكم ويصوغ العقود ويراجعها ويقدّم الاستشارات القانونية.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Markazi+Text:wght@500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#170c0f);--ink:light-dark(#25151a,#f3e9ea);--soft:light-dark(#66535a,#bda9ae);
+--stone:light-dark(#ebe7e6,#22141a);--line:light-dark(#d8cfcf,#432c34);--panel:light-dark(#ffffff,#2a1920);
+--ox:#4b0f1d;--ox2:#651829;--deep:#2c0810;--brass:#dcae68;--link:light-dark(#7a1d31,#e9b9a0);--onox:#fbf1ee;--onoxs:#e2c6c5;
+--head:"Markazi Text","Noto Naskh Arabic","Times New Roman",serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:71px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.8 "IBM Plex Sans Arabic","Segoe UI",Tahoma,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(56px,8vw,112px);padding-inline:max(5vw,16px)}
+.in{max-width:1240px;margin-inline:auto}
+h1,h2,h3{font-family:var(--head);font-weight:600;line-height:1.12;margin:0;text-wrap:balance}
+h1{font-size:clamp(42px,5.6vw,76px)}h2{font-size:clamp(36px,4.2vw,54px)}h3{font-size:28px}
+p{margin:0;max-width:62ch;text-wrap:pretty}a{color:inherit}
+.lead{color:var(--soft);margin-top:14px}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--brass);outline-offset:3px;border-radius:4px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:8px 26px;border-radius:6px;border:1px solid transparent;text-decoration:none;text-align:center;line-height:1.4;font-weight:600;background:var(--brass);color:#2b0a12;transition:background .2s,transform .2s}
+.btn:hover{background:#ecc585;transform:translateY(-2px)}
+.btn.ghost{background:transparent;border-color:#ffffff66;color:var(--onox)}.btn.ghost:hover{background:#ffffff1c}
+.btn.red{background:var(--ox2);color:#fff}.btn.red:hover{background:#7d2236}
+.skip{position:absolute;inset-inline-start:-999px}.skip:focus{inset-inline-start:16px;top:16px;z-index:30;background:#fff;color:#000;padding:8px}
+
+header{position:sticky;top:0;z-index:20;background:var(--ox);color:var(--onox);padding-inline:max(5vw,16px);transition:box-shadow .3s}
+header.on{box-shadow:0 8px 28px #1a03094d}
+header .in{display:flex;align-items:center;gap:28px;min-height:72px}
+.brand{display:flex;align-items:center;gap:12px;font:600 27px/1 var(--head);text-decoration:none;margin-inline-end:auto;white-space:nowrap}
+.brand svg{width:34px;flex:none}
+nav{display:flex;gap:26px}nav a{text-decoration:none;font-size:16px;padding:10px 0;background:linear-gradient(var(--brass),var(--brass)) 100% 85%/0 2px no-repeat;transition:background-size .3s}
+nav a:hover,nav a.cur{background-size:100% 2px}
+header .btn{min-height:44px;padding:4px 20px;font-size:16px}
+#menu{display:none;width:46px;height:46px;background:none;border:1px solid #ffffff55;border-radius:6px;padding:0;place-items:center}
+#menu i{display:block;width:20px;height:2px;background:currentColor;margin:4px auto;transition:transform .25s}
+#menu[aria-expanded=true] i:first-child{transform:translateY(5px) rotate(45deg)}#menu[aria-expanded=true] i:last-child{transform:translateY(-5px) rotate(-45deg)}
+
+.hero{position:relative;background:linear-gradient(#4b0f1d,#5d1626 78%);color:var(--onox);overflow:clip;isolation:isolate;padding-inline:max(5vw,16px)}
+.hall{position:absolute;inset:0;width:100%;height:100%;z-index:-1}
+.hero .in{display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,1fr);align-items:center;gap:24px;min-height:min(780px,calc(100svh - 72px))}
+.say{padding-block:48px;animation:up .9s cubic-bezier(.2,.7,.2,1) both}
+@keyframes up{from{transform:translateY(26px)}}
+.say p{font-size:19px;color:var(--onoxs);margin-top:20px;max-width:46ch}
+.acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.stage{position:relative;align-self:stretch;min-height:440px}
+#gl{position:absolute;inset:0;width:100%;height:100%;cursor:pointer;touch-action:pan-y;display:block;-webkit-mask-image:linear-gradient(90deg,#0000,#000 7%,#000 88%,#0000);mask-image:linear-gradient(90deg,#0000,#000 7%,#000 88%,#0000)}
+.flat{position:absolute;inset:8% 10%;width:80%;height:84%}
+.ready .flat{display:none}
+.hint{position:absolute;inset-inline:0;bottom:16px;text-align:center;font-size:14px;color:var(--onoxs);max-width:none;pointer-events:none}
+
+.lib{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(24px,4vw,64px);margin-top:44px;align-items:end}
+.shelf{display:flex;align-items:flex-end;gap:5px;height:430px;padding-inline:14px;border-bottom:16px solid light-dark(#5a3a2b,#4b3026);box-shadow:0 18px 22px -16px #1a030988;position:sticky;top:110px}
+.book{flex:1;border:0;padding:0;border-radius:5px 5px 1px 1px;color:#f6e3c4;position:relative;height:var(--h);
+background:linear-gradient(90deg,#0006,#fff2 28%,#fff0 55%,#0005),var(--c);transition:transform .45s cubic-bezier(.2,.8,.2,1);display:grid;place-items:center}
+.book::before,.book::after{content:"";position:absolute;inset-inline:0;height:11px;border-block:2px solid #dcae68cc;background:#0002}
+.book::before{top:34px}.book::after{bottom:34px}
+.book span{writing-mode:vertical-rl;font:600 clamp(20px,2.1vw,27px)/1 var(--head);white-space:nowrap}
+.book:hover{transform:translateY(-10px)}.book[aria-selected=true]{transform:translateY(-34px)}
+.book[aria-selected=true]::before,.book[aria-selected=true]::after{background:var(--brass)}
+.page{min-height:430px;background:var(--stone);border-radius:6px;padding:clamp(22px,3vw,40px)}
+.page[hidden]{display:none}.page:not([hidden]){animation:leaf .45s cubic-bezier(.2,.7,.2,1)}
+@keyframes leaf{from{transform:translateX(18px)}}
+.page h3{font-size:38px}.page h4{font-size:17px;font-weight:600;margin:24px 0 6px}
+.page .tags{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px 20px}
+.tags li{padding-block:5px;border-bottom:1px solid var(--line)}
+.docs label{display:flex;gap:12px;align-items:center;min-height:44px;cursor:pointer}
+.docs input{appearance:none;flex:none;width:24px;height:24px;margin:0;border:2px solid var(--soft);border-radius:4px;background:var(--panel);display:grid;place-items:center}
+.docs input:checked{background:var(--ox2);border-color:var(--ox2)}
+.docs input:checked::after{content:"";width:6px;height:12px;border:solid #fff;border-width:0 2.5px 2.5px 0;transform:translateY(-2px) rotate(45deg)}
+.docs input:checked+span{color:var(--soft)}
+.page .foot{display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between;margin-top:18px}
+output{font-variant-numeric:tabular-nums}
+
+.calc{background:var(--stone)}
+.calc .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(28px,5vw,80px);align-items:center}
+.fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:26px}
+.f{display:block;font-weight:500}.f>span{display:block;margin-bottom:6px}
+.f input,.f select,.f textarea{width:100%;min-height:52px;padding:10px 14px;border:1px solid light-dark(#a8989c,#6d525b);border-radius:6px;background:var(--panel);font-size:17px}
+.f textarea{min-height:116px;resize:vertical;display:block}
+.due{background:var(--ox);color:var(--onox);border-radius:8px;padding:clamp(24px,3.4vw,46px)}
+.due b{display:block;font:600 clamp(38px,4.6vw,60px)/1.1 var(--head);margin:4px 0}
+.due small{font-size:16px;color:var(--onoxs)}
+.bar{height:14px;border-radius:7px;background:#ffffff26;margin:28px 0 10px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--brass);border-radius:7px;transition:width .6s cubic-bezier(.2,.7,.2,1)}
+.ends{display:flex;justify-content:space-between;gap:12px;font-size:15px;color:var(--onoxs)}
+.note{font-size:15px;color:var(--soft);margin-top:18px}
+
+.path{list-style:none;margin:56px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px;position:relative}
+.path::before,.path::after{content:"";position:absolute;top:13px;inset-inline:0;height:4px;background:var(--line)}
+.path::after{background:var(--ox2);transform:scaleX(var(--p,1));transform-origin:right}
+.path li{padding-top:46px;position:relative}
+.path li::before{content:"";position:absolute;z-index:1;top:0;inset-inline-start:0;width:30px;height:30px;border-radius:50%;background:var(--bg);border:4px solid var(--line);transition:background .3s,border-color .3s}
+.path li.hit::before{background:var(--brass);border-color:var(--ox2)}
+.path p{color:var(--soft);margin-top:8px}.path strong{display:block;margin-top:12px;font-weight:600;font-size:16px}
+
+.who{background:var(--ox);color:var(--onox)}
+.who .in{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,5vw,80px);align-items:center}
+.who p{color:var(--onoxs);margin-top:16px}
+.pic{width:100%;display:block;border-radius:8px}
+dl{margin:30px 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 32px}
+dl div{border-top:1px solid #ffffff3d;padding-block:14px}dt{color:var(--onoxs);font-size:15px}dd{margin:0;font-weight:500}
+
+.fees{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:40px;border-block:2px solid var(--ink)}
+.fees div{padding:28px 32px 30px}.fees div+div{border-inline-start:1px solid var(--line)}
+.fees div:first-child{padding-inline-start:0}.fees p{color:var(--soft);margin-top:8px}
+.fees strong{display:block;margin-top:14px;font-weight:600}
+
+.faq .in{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:clamp(24px,5vw,80px)}
+.faq{background:var(--stone)}
+details{border-bottom:1px solid light-dark(#c3b7b7,#4d353d)}
+summary{list-style:none;cursor:pointer;padding:18px 0;font-weight:600;font-size:18px;display:flex;justify-content:space-between;gap:20px;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";flex:none;width:11px;height:11px;border:solid var(--link);border-width:0 2.5px 2.5px 0;transform:rotate(45deg);transition:transform .25s;margin-inline-end:6px}
+details[open] summary::after{transform:rotate(225deg)}details p{padding-bottom:22px;color:var(--soft)}
+
+.book-it{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);margin-top:40px;align-items:start}
+form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 16px}form .w{grid-column:1/-1}
+fieldset{border:0;padding:0;margin:0}legend{padding:0;margin-bottom:8px;font-weight:500}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips label{position:relative;cursor:pointer}.chips input{position:absolute;inset:0;width:100%;height:100%;opacity:0;margin:0;cursor:pointer}
+.chips span{display:grid;place-items:center;text-align:center;min-height:48px;padding:6px 16px;border:1px solid light-dark(#a8989c,#6d525b);border-radius:6px;line-height:1.35;transition:background .2s}
+.chips input:hover+span{background:var(--stone)}.chips input:checked+span{background:var(--ox2);border-color:var(--ox2);color:#fff}
+.chips input:focus-visible+span{outline:3px solid var(--brass);outline-offset:2px}
+.letter{position:sticky;top:100px;background:var(--stone);border-radius:8px;padding:clamp(22px,3vw,36px)}
+#msg{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--panel);border-radius:6px;padding:20px;margin:14px 0 18px;min-height:250px;box-shadow:0 10px 24px -16px #2c081088}
+.letter .acts{margin:0}.letter .btn{flex:1 1 170px}
+.btn.out{background:transparent;border-color:currentColor;color:var(--ink)}.btn.out:hover{background:var(--panel)}
+
+footer{background:var(--deep);color:var(--onoxs);padding-block:56px 28px}
+footer .in{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:32px}
+footer h3{color:var(--onox);margin-bottom:8px}footer a{display:inline-block;padding-block:4px}
+footer .end{grid-column:1/-1;border-top:1px solid #ffffff26;padding-top:20px;font-size:15px;max-width:none}
+.dock{display:none}
+
+@media(max-width:1000px){
+#menu{display:grid;align-content:center}header .btn{display:none}
+nav{display:none;position:absolute;top:72px;inset-inline:0;background:var(--ox);flex-direction:column;gap:0;padding:4px max(5vw,16px) 20px;box-shadow:0 20px 28px #1a030966}
+nav.open{display:flex}nav a{padding:13px 0;font-size:18px;border-bottom:1px solid #ffffff22;background:none}}
+@media(max-width:860px){
+.lib,.calc .in,.who .in,.faq .in,.book-it{grid-template-columns:minmax(0,1fr)}
+.shelf,.letter{position:relative;top:0}.shelf{height:330px;margin-top:24px;gap:4px;padding-inline:8px}
+.page{min-height:0}.path{grid-template-columns:repeat(2,minmax(0,1fr))}.path::before,.path::after{display:none}
+.fees{grid-template-columns:minmax(0,1fr)}.fees div,.fees div:first-child{padding:22px 0}.fees div+div{border-inline-start:0;border-top:1px solid var(--line)}
+.pic{max-height:420px;object-fit:cover}}
+@media(max-width:640px){
+.hero .in{grid-template-columns:minmax(0,1fr);gap:0}.say{padding-block:36px 0}.say p{font-size:18px}.stage{min-height:400px}
+.hero .acts .btn{flex:1 1 150px;padding-inline:14px}
+footer .in,dl,form,.path{grid-template-columns:minmax(0,1fr)}.path{gap:26px}.path li{padding:0 46px 0 0}
+body{padding-bottom:68px}
+.dock{position:fixed;z-index:15;inset:auto 0 0;display:grid;grid-template-columns:1fr 1fr;background:var(--ox);box-shadow:0 -6px 20px #1a030944}
+.dock a{display:grid;place-items:center;min-height:60px;text-decoration:none;font-weight:600;color:var(--onox)}.dock a+a{background:var(--brass);color:#2b0a12}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<a class="skip" href="#areas">تجاوز إلى المحتوى</a>
+<header id="top"><div class="in">
+<a class="brand" href="#top"><svg viewBox="0 0 40 40" fill="none" stroke="#dcae68" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 5v28M12 35h16M6 11c8 0 8-3 14-3s6 3 14 3M6 11 1.5 23h9zM34 11l-4.500 12h9z"/></svg><span data-o="name"></span></a>
+<nav id="nav" aria-label="أقسام الموقع"><a href="#areas">مجالات العمل</a><a href="#deadline">مهلة الاعتراض</a><a href="#steps">سير القضية</a><a href="#about">المحامي</a><a href="#fees">الأتعاب</a><a href="#faq">أسئلة</a></nav>
+<a class="btn" href="#booking">احجز استشارة</a>
+<button id="menu" aria-label="القائمة" aria-expanded="false" aria-controls="nav"><i></i><i></i></button>
+</div></header>
+
+<main>
+<section class="hero">
+<svg class="hall" viewBox="0 0 1400 780" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+<defs><linearGradient id="sh" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f3b48e" stop-opacity=".2"/><stop offset="1" stop-color="#f3b48e" stop-opacity="0"/></linearGradient>
+<linearGradient id="fl" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#7a2637"/><stop offset="1" stop-color="#3c0b17"/></linearGradient>
+<linearGradient id="dm"><stop offset=".42" stop-color="#430d1a" stop-opacity="0"/><stop offset=".68" stop-color="#430d1a" stop-opacity=".78"/></linearGradient><linearGradient id="co" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#86303f"/><stop offset=".35" stop-color="#702334"/><stop offset="1" stop-color="#4a0f1d"/></linearGradient></defs>
+<g id="arches"></g><path d="M0 655H1400V780H0z" fill="url(#fl)"/><path d="M0 655H1400" stroke="#a04a55" stroke-width="2"/>
+<path fill="url(#dm)" d="M0 0h1400v655H0z"/><path d="M40 0H200L760 780H400zM-60 0H280L900 780H300z" fill="url(#sh)"/></svg>
+<div class="in">
+<div class="say"><h1>محامٍ يترافع عنك، ويراجع عقدك قبل أن توقّعه</h1>
+<p>نمثّل الأفراد والشركات أمام المحاكم، ونصوغ العقود ونراجعها، ونخبرك في أول جلسة بموقفك النظامي وخياراتك وكلفتها.</p>
+<div class="acts"><a class="btn" href="#booking">احجز استشارة</a><a class="btn ghost" href="#areas">ابحث عن نوع قضيتك</a></div></div>
+<div class="stage" id="stage">
+<svg class="flat" viewBox="0 0 400 400" fill="none" stroke="#dcae68" stroke-width="7" stroke-linecap="round" aria-hidden="true"><path d="M200 50v300M130 365h140M50 100c90 0 90-25 150-25s60 25 150 25"/><path stroke-width="2.500" d="M50 100 5 240M50 100l45 140M350 100l-45 140M350 100l45 140"/><path fill="#dcae68" stroke="none" d="M0 240h100c-8 34-92 34-100 0zM300 240h100c-8 34-92 34-100 0z"/></svg>
+<canvas id="gl" role="img" aria-label="ميزان عدالة نحاسي ثلاثي الأبعاد يتأرجح حتى يستقر متوازناً"></canvas>
+<p class="hint" id="hint" hidden>اضغط على إحدى الكفّتين لتضع فيها ثقلاً</p></div>
+</div></section>
+
+<section class="band" id="areas"><div class="in">
+<h2>اختر المجال الأقرب إلى قضيتك</h2>
+<p class="lead">كل مجلد يوضح ما نتولاه فيه، والمستندات التي تختصر وقت الجلسة الأولى إن أحضرتها معك.</p>
+<div class="lib"><div class="shelf" role="tablist" aria-label="مجالات العمل" id="shelf"></div><div id="pages"></div></div>
+</div></section>
+
+<section class="band calc" id="deadline"><div class="in">
+<div><h2>كم بقي لك للاعتراض على الحكم؟</h2>
+<p class="lead">فوات مهلة الاعتراض يُسقط الحق في طلب الاستئناف. أدخل تاريخ استلام الحكم لتقدير آخر يوم.</p>
+<div class="fields"><label class="f"><span>تاريخ استلام الحكم</span><input type="date" id="got"></label>
+<label class="f"><span>نوع الحكم</span><select id="kind"><option value="30">حكم عادي، 30 يوماً</option><option value="10">أمر مستعجل، 10 أيام</option></select></label></div>
+<p class="note">تقدير مبني على المادة 187 من نظام المرافعات الشرعية السعودي، ويبدأ العد من اليوم التالي للاستلام. قد تختلف المهلة بحسب المحكمة ونوع الدعوى، فأكّدها مع المحامي.</p></div>
+<div class="due" aria-live="polite"><small>آخر يوم تقديري للاعتراض</small><b id="dueG"></b><small id="dueH"></small>
+<div class="bar"><i id="dueBar"></i></div><div class="ends"><span id="dueUsed"></span><span id="dueLeft"></span></div>
+<p id="dueSay" style="margin:22px 0 20px"></p><a class="btn" href="#booking" data-pick="appeal">اطلب مراجعة الحكم</a></div>
+</div></section>
+
+<section class="band" id="steps"><div class="in"><h2>من أول اتصال إلى تنفيذ الحكم</h2>
+<ol class="path" id="path">
+<li><h3>الاستشارة</h3><p>نسمع الوقائع ونطّلع على المستندات ونحدد موقفك النظامي.</p><strong>تخرج منها برأي واضح في جدوى القضية</strong></li>
+<li><h3>الدراسة والاتفاق</h3><p>ندرس الملف ونكتب خطة العمل، ثم نوقّع عقد أتعاب مفصّلاً.</p><strong>تعرف النطاق والكلفة قبل البدء</strong></li>
+<li><h3>الترافع</h3><p>نقيد الدعوى أو نجيب عنها، ونعدّ المذكرات ونحضر الجلسات.</p><strong>يصلك ملخص مكتوب بعد كل جلسة</strong></li>
+<li><h3>الحكم والتنفيذ</h3><p>نراجع الحكم، ونعترض عليه عند الحاجة، أو نتابع طلب التنفيذ.</p><strong>لا ينتهي عملنا بصدور الحكم</strong></li>
+</ol></div></section>
+
+<section class="band who" id="about"><div class="in">
+<svg class="pic" viewBox="0 0 480 560" preserveAspectRatio="xMidYMid slice" role="img" aria-label="رسم لمكتب المحامي: كرسي ومكتب ومجلدات قانونية قرب نافذة">
+<defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#f4cfae"/><stop offset="1" stop-color="#e09a86"/></linearGradient><linearGradient id="lt" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffd9b0" stop-opacity=".4"/><stop offset="1" stop-color="#ffd9b0" stop-opacity="0"/></linearGradient></defs>
+<path fill="#74263a" d="M0 0h480v560H0z"/><path fill="url(#w)" d="M60 330V150a85 85 0 0 1 170 0v180z"/><path d="M90 330v-66h34v-40h30v62h36v44z" fill="#c67a74"/><path d="M145 65v265M60 200h170" stroke="#571526" stroke-width="7"/><path d="M60 330V150a85 85 0 0 1 170 0v180z" fill="none" stroke="#571526" stroke-width="11"/>
+<path fill="url(#lt)" d="M60 150 230 90 480 420V560H210z"/>
+<g id="mini"></g>
+<path d="M188 425V262q0-42 52-42t52 42v163z" fill="#35101a"/><path d="M202 420V268q0-32 38-32t38 32v152z" fill="#4f1a27"/><g fill="#dcae68"><circle cx="225" cy="280" r="3.500"/><circle cx="255" cy="280" r="3.500"/><circle cx="240" cy="310" r="3.500"/><circle cx="225" cy="340" r="3.500"/><circle cx="255" cy="340" r="3.500"/></g>
+<path d="M24 400h432v22H24z" fill="#9a5f41"/><path d="M24 400h432v6H24z" fill="#c98a62"/><path d="M44 422h392v138H44z" fill="#6d3d2b"/><path d="M62 440h150v102H62zM268 440h150v102H268z" fill="#5b3122"/><path d="M122 488h30M328 488h30" stroke="#dcae68" stroke-width="6" stroke-linecap="round"/>
+<path d="M62 384h104v16H62z" fill="#26343a"/><path d="M70 368h90v16H70z" fill="#8d6a3a"/><path d="M78 354h78v14H78z" fill="#f2e4da"/><path d="m212 400 14-9h76l12 9z" fill="#fbf1ee"/><path d="m292 394 44-46" stroke="#1d0a0f" stroke-width="5" stroke-linecap="round"/>
+<path d="M398 400v-66" stroke="#dcae68" stroke-width="6"/><path d="M374 400h48" stroke="#dcae68" stroke-width="8" stroke-linecap="round"/><path d="M352 336q4-40 46-40t46 40z" fill="#2c5a4a"/><path d="M352 336q4-40 46-40l-10 40z" fill="#3f7863"/></svg>
+<div><h2 data-o="lawyer"></h2><p>يتولى ملفك بنفسه من الجلسة الأولى حتى إغلاقه، فلا تعيد شرح قضيتك لموظف جديد في كل مرة. يكتب لك رأيه بلغة تفهمها، ويصارحك إن كان الصلح خيراً لك من التقاضي.</p>
+<dl><div><dt>رقم الترخيص</dt><dd data-o="license"></dd></div><div><dt>المؤهل</dt><dd data-o="degree"></dd></div><div><dt>لغات العمل</dt><dd data-o="langs"></dd></div><div><dt>نطاق الترافع</dt><dd data-o="scope"></dd></div></dl></div>
+</div></section>
+
+<section class="band" id="fees"><div class="in"><h2>الأتعاب مكتوبة قبل أن يبدأ العمل</h2>
+<div class="fees"><div><h3>مبلغ مقطوع</h3><p>سعر واحد متفق عليه لعمل محدد النطاق.</p><strong>لصياغة العقود واللوائح والقضايا الواضحة</strong></div>
+<div><h3>على مراحل</h3><p>دفعة عند البدء، ثم دفعة مع كل مرحلة تُنجز.</p><strong>للقضايا التي تمر بأكثر من درجة تقاضٍ</strong></div>
+<div><h3>اشتراك شهري</h3><p>ساعات استشارة ومراجعة ثابتة كل شهر.</p><strong>للشركات التي تحتاج محامياً باستمرار</strong></div></div>
+<p class="note">لا تشمل الأتعاب الرسوم القضائية وأجور الخبراء، ونوضحها لك منفصلة.</p></div></section>
+
+<section class="band faq" id="faq"><div class="in"><h2>أسئلة تصلنا قبل الجلسة الأولى</h2><div id="qs"></div></div></section>
+
+<section class="band" id="booking"><div class="in"><h2>احجز استشارتك</h2><p class="lead">املأ الحقول فتُكتب الرسالة أمامك، ثم أرسلها عبر واتساب. يتأكد الموعد بعد ردّ المكتب.</p>
+<div class="book-it"><form id="form">
+<label class="f"><span>الاسم</span><input id="fname" autocomplete="name" required></label>
+<label class="f"><span>رقم الجوال</span><input id="fphone" type="tel" dir="ltr" style="text-align:right" autocomplete="tel" inputmode="tel" pattern="[+0-9٠-٩ ]{9,16}" title="أدخل رقم جوال صحيحاً" required></label>
+<label class="f w"><span>موضوع الاستشارة</span><select id="farea"></select></label>
+<fieldset class="w"><legend>طريقة اللقاء</legend><div class="chips" id="how"></div></fieldset>
+<fieldset class="w"><legend>اليوم</legend><div class="chips" id="day"></div></fieldset>
+<fieldset class="w"><legend>الفترة</legend><div class="chips" id="time"></div></fieldset>
+<label class="f w"><span>نبذة قصيرة (اختياري)</span><textarea id="fnote" maxlength="500" aria-describedby="priv"></textarea></label>
+<p class="note w" id="priv" style="margin:0">لا ترسل مستندات سرية أو أرقام هوية في هذه الرسالة. إرسالها لا يُنشئ علاقة توكيل.</p></form>
+<aside class="letter"><h3>رسالتك إلى المكتب</h3><div id="msg"></div>
+<div class="acts"><a class="btn red" id="wa" target="_blank" rel="noopener">أرسل عبر واتساب</a><button class="btn out" id="copy" type="button">انسخ الرسالة</button></div></aside></div>
+</div></section>
+</main>
+
+<footer class="band"><div class="in">
+<div><h3 data-o="name"></h3><p>ترافع وعقود واستشارات قانونية للأفراد والشركات.</p></div>
+<div><h3>التواصل</h3><a data-tel dir="ltr"></a><br><a data-mail dir="ltr"></a></div>
+<div><h3>المكتب</h3><p data-o="address"></p><p data-o="hours"></p></div>
+<p class="end">اسم المكتب وبيانات التواصل في هذه النسخة تجريبية. محتوى الموقع للتعريف العام ولا يُعد استشارة قانونية.</p>
+</div></footer>
+<div class="dock"><a data-tel-link>اتصل بالمكتب</a><a href="#booking">احجز استشارة</a></div>
+
+<script>
+/* ======== بيانات المكتب: عدّلها هنا فقط ======== */
+const OFFICE={
+ name:'مكتب الحُجّة للمحاماة',
+ lawyer:'محامٍ واحد مسؤول عن ملفك',      // ضع اسم المحامي هنا
+ license:'يُضاف رقم الترخيص',
+ degree:'يُضاف المؤهل والجامعة',
+ langs:'العربية والإنجليزية',
+ scope:'المحاكم بدرجاتها واللجان',
+ phone:'011 555 0100',
+ whatsapp:'',                             // مثال: 9665XXXXXXXX ، وإن تُرك فارغاً يختار الزائر جهة الاتصال بنفسه
+ email:'info@example.com',
+ address:'الرياض، المملكة العربية السعودية',
+ hours:'الأحد إلى الخميس، 9 صباحاً إلى 5 مساءً'
+};
+</script>
+<script>
+{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+$$('[data-o]').forEach(e=>e.textContent=OFFICE[e.dataset.o]);
+const tel='tel:'+OFFICE.phone.replace(/\s/g,'');
+$$('[data-tel]').forEach(e=>{e.textContent=OFFICE.phone;e.href=tel});
+$('[data-tel-link]').href=tel;
+$$('[data-mail]').forEach(e=>{e.textContent=OFFICE.email;e.href='mailto:'+OFFICE.email});
+
+/* قاعة الأعمدة */
+$('#arches').innerHTML=[0,1,2,3,4,5].map(i=>{const x=i*260-80;return `<path d="M${x+54} 655V270a90 90 0 0 1 180 0v385z" fill="#390a15"/><path d="M${x+72} 655V274a72 72 0 0 1 144 0v381z" fill="#2c0810"/><path d="M${x-10} 655V250h48v405z" fill="url(#co)"/><path d="M${x-22} 250v-22h72v22zM${x-22} 655v-26h72v26z" fill="#803041"/>`}).join('');
+$('#mini').innerHTML=[0,1].map(r=>`<path d="M300 ${170+r*110}h160v9H300z" fill="#9a5f41"/>`+[['#4b0f1d',70],['#8d6a3a',60],['#26343a',76],['#a04a55',64],['#35101a',72],['#2c5a4a',58],['#8d6a3a',68]].map((b,i)=>`<path d="M${306+i*21} ${170+r*110-b[1]+(r?i%3*5:0)}h18V${170+r*110}h-18z" fill="${b[0]}"/>`).join('')).join('');
+
+/* المجالات */
+const A=[
+['civil','الأحوال الشخصية','#6a1a2b','92%','نرافقك في قضايا الأسرة بهدوء، ونبدأ بالصلح متى كان ممكناً.',['الطلاق والخلع والفسخ','الحضانة والزيارة','النفقة','قسمة التركات'],['عقد الزواج أو صك الطلاق','سجل الأسرة','إثبات الدخل والمصروفات','حصر الورثة إن وُجدت تركة']],
+['labor','القضايا العمالية','#2b3a40','82%','نمثّل الموظف وصاحب العمل في التسوية الودية وأمام المحكمة العمالية.',['الفصل والتعويض','الأجور المتأخرة','مكافأة نهاية الخدمة','لوائح العمل الداخلية'],['عقد العمل','كشف الراتب أو الحساب','خطاب الفصل أو الاستقالة','المراسلات مع جهة العمل']],
+['trade','القضايا التجارية','#7d5a2c','97%','نتولى منازعات الشركاء والموردين والمطالبات المالية بين التجار.',['منازعات الشركاء','المطالبات المالية','الأوراق التجارية','الإفلاس والتصفية'],['السجل التجاري','العقد محل النزاع','الفواتير وسندات الاستلام','كشف المطالبة']],
+['contract','العقود والشركات','#3c2119','86%','نصوغ ما يحميك، ونقرأ ما سيُطلب منك توقيعه بنداً بنداً.',['صياغة العقود ومراجعتها','تأسيس الشركات','اتفاقيات السرية','التفاوض على الشروط'],['مسودة العقد','بيانات الأطراف','ما اتُّفق عليه شفهياً','الملاحق والعروض']],
+['estate','القضايا العقارية','#8a2f3c','78%','نعالج نزاعات البيع والإيجار والمقاولات من فحص الصك إلى الحكم.',['نزاعات البيع والإفراغ','الإيجار والإخلاء','عقود المقاولات','قسمة العقار المشترك'],['صك الملكية','عقد البيع أو الإيجار','إيصالات الدفع','صور الموقع أو تقرير هندسي']],
+['crime','القضايا الجزائية','#1f1a24','94%','نحضر معك التحقيق ونتولى الدفاع في كل مراحل القضية.',['الحضور أثناء التحقيق','الدفاع أمام المحكمة','الجرائم المعلوماتية','طلب التعويض ورد الاعتبار'],['رقم القضية أو البلاغ','قرار الاتهام إن صدر','أسماء الشهود','الأدلة الرقمية محفوظة كما هي']]];
+$('#shelf').innerHTML=A.map((a,i)=>`<button class="book" role="tab" id="t-${a[0]}" aria-controls="p-${a[0]}" aria-selected="false" style="--c:${a[2]};--h:${a[3]}"><span>${a[1]}</span></button>`).join('');
+$('#pages').innerHTML=A.map(a=>`<article class="page" role="tabpanel" id="p-${a[0]}" aria-labelledby="t-${a[0]}" hidden><h3>${a[1]}</h3><p style="margin-top:8px">${a[4]}</p><h4>ما نتولاه</h4><ul class="tags">${a[5].map(x=>`<li>${x}</li>`).join('')}</ul><h4>ما تحضره معك</h4><div class="docs">${a[6].map((x,i)=>`<label><input type="checkbox" id="d-${a[0]}-${i}"><span>${x}</span></label>`).join('')}</div><div class="foot"><output></output><a class="btn red" href="#booking" data-pick="${a[0]}">احجز في هذا المجال</a></div></article>`).join('');
+const pick=(id,f)=>{A.forEach(a=>{const on=a[0]===id,b=$('#t-'+a[0]);b.setAttribute('aria-selected',on);b.tabIndex=on?0:-1;$('#p-'+a[0]).hidden=!on;if(on&&f)b.focus()})};
+$('#shelf').onclick=e=>{const b=e.target.closest('.book');if(b)pick(b.id.slice(2))};
+$('#shelf').onkeydown=e=>{const i=A.findIndex(a=>$('#t-'+a[0])===document.activeElement),n={ArrowLeft:i+1,ArrowRight:i-1,Home:0,End:A.length-1}[e.key];if(n==null)return;e.preventDefault();pick(A[(n+A.length)%A.length][0],1)};
+const tally=p=>{const n=p.querySelectorAll('input:checked').length;p.querySelector('output').textContent=n===4?'ملفك جاهز للجلسة الأولى':n?`جهّزت ${n} من 4 مستندات`:'أشّر على ما هو متوفر لديك'};
+$$('.page').forEach(p=>{tally(p);p.onchange=()=>{tally(p);write()}});
+
+/* حاسبة المهلة */
+const pad=n=>String(n).padStart(2,'0'),iso=d=>`${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`;
+const now=()=>{const d=new Date();return new Date(d.getFullYear(),d.getMonth(),d.getDate())};
+const plus=(d,n)=>new Date(d.getFullYear(),d.getMonth(),d.getDate()+n);
+const fmt=(o,c='gregory')=>new Intl.DateTimeFormat(`ar-SA-u-ca-${c}-nu-latn`,o);
+const days=n=>n===1?'يوم واحد':n===2?'يومان':n<=10?n+' أيام':n+' يوماً';
+$('#got').value=iso(plus(now(),-9));$('#got').max=iso(now());
+const due=()=>{const v=$('#got').value.split('-').map(Number),n=+$('#kind').value;
+ if(v.length<3||!v[0]){$('#dueG').textContent='أدخل التاريخ';$('#dueH').textContent=$('#dueUsed').textContent=$('#dueLeft').textContent=$('#dueSay').textContent='';$('#dueBar').style.width=0;return}
+ const s=new Date(v[0],v[1]-1,v[2]),e=plus(s,n),used=Math.round((now()-s)/864e5),left=n-used;
+ $('#dueG').textContent=fmt({weekday:'long',day:'numeric',month:'long',year:'numeric'}).format(e);
+ $('#dueH').textContent=fmt({day:'numeric',month:'long',year:'numeric'},'islamic-umalqura').format(e);
+ $('#dueBar').style.width=Math.max(0,Math.min(100,used/n*100))+'%';
+ $('#dueUsed').textContent=used<0?'التاريخ في المستقبل':used===0?'استلمته اليوم':'مضى '+days(used);$('#dueLeft').textContent=left>0?'بقي '+days(left):left===0?'اليوم آخر يوم':'انتهت المهلة';
+ $('#dueSay').textContent=left<0?'يبدو أن المهلة انتهت. راجع المحامي فوراً لمعرفة ما إذا كان لديك طريق نظامي آخر.':left<=7?'الوقت ضيق، وإعداد لائحة الاعتراض يحتاج أياماً. تواصل معنا اليوم.':[5,6].includes(e.getDay())?'آخر يوم يوافق عطلة نهاية الأسبوع، فالأسلم أن تقدّم الاعتراض قبلها.':'لديك وقت لدراسة الحكم، وكلما بدأنا مبكراً كانت اللائحة أقوى.'};
+$('#got').oninput=$('#kind').onchange=due;due();
+
+/* الأسئلة */
+$('#qs').innerHTML=[['هل ما أقوله في الاستشارة سري؟','نعم. المحامي ملزم بحفظ أسرار موكله، ويشمل ذلك ما تذكره في الاستشارة حتى لو لم توكّله بعدها.'],['هل أحتاج إلى وكالة من البداية؟','لا تحتاج إليها للاستشارة. نطلبها فقط عندما نبدأ بتمثيلك أمام المحكمة أو الجهات الرسمية، ونرسل لك الصيغة المناسبة.'],['هل تضمنون كسب القضية؟','لا، ولا يستطيع ذلك أي محامٍ. ما نقدمه هو تقدير صريح لنقاط القوة والضعف قبل أن تدفع أتعاب القضية.'],['كم تستغرق القضية؟','يختلف ذلك بحسب المحكمة وعدد الجلسات والحاجة إلى خبير. نعطيك تقديراً بعد الاطلاع على الملف ونحدّثه كلما تغيّر.'],['هل يمكن أن تكون الاستشارة عن بُعد؟','نعم، هاتفياً أو بمكالمة مرئية. اختر الطريقة عند الحجز.']].map((q,i)=>`<details${i?'':' open'}><summary>${q[0]}</summary><p>${q[1]}</p></details>`).join('');
+
+/* الحجز */
+$('#farea').innerHTML=[...A.map(a=>[a[0],a[1]]),['appeal','الاعتراض على حكم'],['other','موضوع آخر']].map(a=>`<option value="${a[0]}">${a[1]}</option>`).join('');
+const chips=(id,list)=>$('#'+id).innerHTML=list.map((x,i)=>`<label><input type="radio" name="${id}" id="${id}-${x[0]}" value="${x[1]}"${i?'':' checked'}><span>${x[2]||x[1]}</span></label>`).join('');
+chips('how',[['office','في المكتب'],['call','مكالمة هاتفية'],['video','مكالمة مرئية']]);
+const dl=[];for(let i=1;dl.length<5;i++){const d=plus(now(),i);if(![5,6].includes(d.getDay())){const w=fmt({weekday:'long'}).format(d),m=fmt({day:'numeric',month:'long'}).format(d);dl.push([iso(d),w+' '+m,w+'<br>'+m])}}
+chips('day',dl);chips('time',[['am','صباحاً، 9 إلى 12'],['noon','ظهراً، 12 إلى 3'],['pm','عصراً، 3 إلى 5']]);
+const val=n=>$(`input[name=${n}]:checked`).value;
+const write=()=>{const id=$('#farea').value,p=$('#p-'+id),have=p?[...p.querySelectorAll('input:checked+span')].map(s=>s.textContent):[],note=$('#fnote').value.trim();
+ const t=['السلام عليكم، أرغب في حجز استشارة.','','الاسم: '+($('#fname').value.trim()||'…'),'الجوال: '+($('#fphone').value.trim()||'…'),'الموضوع: '+$('#farea').selectedOptions[0].text,'اللقاء: '+val('how'),'الموعد المفضل: '+val('day')+'، '+val('time')];
+ if(have.length)t.push('المستندات المتوفرة: '+have.join('، '));if(note)t.push('','نبذة: '+note);
+ $('#msg').textContent=t.join('\n');$('#wa').href='https://wa.me/'+OFFICE.whatsapp+'?text='+encodeURIComponent(t.join('\n'))};
+$('#form').oninput=$('#form').onchange=write;$('#form').onsubmit=e=>e.preventDefault();
+$('#wa').onclick=e=>{if(!$('#form').reportValidity())e.preventDefault()};
+$('#copy').onclick=async()=>{if(!$('#form').reportValidity())return;let ok=1;try{await navigator.clipboard.writeText($('#msg').textContent)}catch{const r=document.createRange();r.selectNodeContents($('#msg'));getSelection().removeAllRanges();getSelection().addRange(r);ok=0}$('#copy').textContent=ok?'نُسخت الرسالة':'حُدّد النص، انسخه يدوياً';setTimeout(()=>$('#copy').textContent='انسخ الرسالة',2500)};
+$$('[data-pick]').forEach(b=>b.addEventListener('click',()=>{$('#farea').value=b.dataset.pick;$('#farea').dispatchEvent(new Event('input',{bubbles:true}))}));
+pick('trade');write();
+
+/* التنقل والتمرير */
+const mn=on=>{$('#nav').classList.toggle('open',on);$('#menu').setAttribute('aria-expanded',on)};
+$('#menu').onclick=()=>mn(!$('#nav').classList.contains('open'));$('#nav').onclick=e=>{if(e.target.closest('a'))mn(false)};
+addEventListener('keydown',e=>{if(e.key==='Escape')mn(false)});
+const still=matchMedia('(prefers-reduced-motion:reduce)').matches,path=$('#path'),links=$$('#nav a');
+const onS=()=>{$('header').classList.toggle('on',scrollY>10);
+ const r=path.getBoundingClientRect(),p=still?1:Math.max(0,Math.min(1,(innerHeight*.85-r.top)/(innerHeight*.5)));path.style.setProperty('--p',p);[...path.children].forEach((l,i)=>l.classList.toggle('hit',p>=i/4+.02));
+ let c=null;links.forEach(a=>{if($(a.getAttribute('href')).getBoundingClientRect().top<innerHeight*.4)c=a});if($('#booking').getBoundingClientRect().top<innerHeight*.4)c=null;links.forEach(a=>a.classList.toggle('cur',a===c))};
+addEventListener('scroll',onS,{passive:true});addEventListener('resize',onS);onS();
+}
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+if(window.THREE)try{
+/* ميزان ثلاثي الأبعاد بمحاكاة فيزيائية بسيطة */
+const T=THREE,cv=document.getElementById('gl'),stage=document.getElementById('stage');
+const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const R=new T.WebGLRenderer({canvas:cv,alpha:true,antialias:true});
+R.setPixelRatio(Math.min(devicePixelRatio,2));R.outputEncoding=T.sRGBEncoding;R.toneMapping=T.ACESFilmicToneMapping;R.toneMappingExposure=1.15;R.shadowMap.enabled=true;R.shadowMap.type=T.PCFSoftShadowMap;
+const S=new T.Scene(),C=new T.PerspectiveCamera(28,1,.1,60);
+/* بيئة انعكاس: صناديق ضوء داخل غرفة عنابية */
+const E=new T.Scene(),box=(c,k,x,y,z,w,h,d)=>{const m=new T.Mesh(new T.BoxGeometry(w,h,d),new T.MeshBasicMaterial({color:new T.Color(c).multiplyScalar(k),side:T.DoubleSide}));m.position.set(x,y,z);E.add(m)};
+box('#5a1a28',.55,0,0,0,20,20,20);box('#ffe9cf',7,-7,5,4,.2,7,5);box('#ffd2b0',3,7,3,3,.2,8,1.6);box('#ffffff',4,0,9,0,6,.2,4);box('#ffcaa0',1.6,0,1,9,8,1,.2);box('#1a0408',1,0,-9,0,20,.2,20);
+S.environment=new T.PMREMGenerator(R).fromScene(E,.03).texture;
+const brass=new T.MeshStandardMaterial({color:'#d9a355',metalness:1,roughness:.24}),dull=new T.MeshStandardMaterial({color:'#b98743',metalness:1,roughness:.42,side:T.DoubleSide}),marble=new T.MeshStandardMaterial({color:'#16070b',metalness:0,roughness:.22,envMapIntensity:.5});
+const key=new T.DirectionalLight('#ffe2c4',2.1);key.position.set(-4,8,5);key.castShadow=true;key.shadow.mapSize.set(1024,1024);Object.assign(key.shadow.camera,{left:-4,right:4,top:6,bottom:-3});key.shadow.radius=5;key.shadow.bias=-.0006;S.add(key);
+const W=new T.Group();S.add(W);
+const mesh=(g,m,p=W,y=0)=>{const o=new T.Mesh(g,m);o.position.y=y;o.castShadow=o.receiveShadow=true;p.add(o);return o};
+const lathe=(pts,m,p,y)=>mesh(new T.LatheGeometry(pts.map(a=>new T.Vector2(...a)),72),m,p,y);
+const floor=new T.Mesh(new T.PlaneGeometry(30,30),new T.ShadowMaterial({opacity:.42}));floor.rotation.x=-Math.PI/2;floor.receiveShadow=true;S.add(floor);
+lathe([[0,0],[1.02,0],[1.05,.03],[1.05,.17],[1,.22],[.86,.23],[.86,.36],[.82,.4],[0,.4]],marble);
+lathe([[0,.4],[.62,.4],[.64,.44],[.6,.5],[.4,.56],[.24,.7],[.16,.9],[.2,.95],[.2,1],[.14,1.05],[.1,1.2],[.085,2],[.075,2.9],[.12,2.95],[.13,3.02],[.09,3.08],[.07,3.3],[.07,3.62],[0,3.64]],brass);
+lathe([[0,0],[.1,.02],[.15,.1],[.15,.17],[.1,.26],[.04,.31],[.03,.4],[0,.5]],brass,W,3.62);
+/* العارضة */
+const L=1.62,H=3.4,beam=new T.Group();beam.position.y=H;W.add(beam);
+const pts=[];for(let i=0;i<=24;i++){const u=i/12-1;pts.push(new T.Vector3(u*L,.13*Math.cos(u*Math.PI)+.0-.0,0))}
+const curve=new T.CatmullRomCurve3(pts);mesh(new T.TubeGeometry(curve,90,.05,14),brass,beam);
+const hub=mesh(new T.CylinderGeometry(.19,.19,.24,40),brass,beam);hub.rotation.x=Math.PI/2;hub.position.y=.08;
+const rim=mesh(new T.TorusGeometry(.19,.03,12,40),dull,beam);rim.position.set(0,.08,.12);
+[-1,1].forEach(s=>{const b=mesh(new T.SphereGeometry(.085,24,18),brass,beam);b.position.set(s*L,-.13,0);mesh(new T.TubeGeometry(new T.CatmullRomCurve3([[.05,-.34],[.26,-.33],[.46,-.2],[.6,-.02],[.72,.05]].map(a=>new T.Vector3(a[0]*s,a[1],0))),40,.024,10),brass,beam)});
+/* الكفّتان والسلاسل */
+const PR=.66,DP=1.55,link=new T.TorusGeometry(.034,.0095,6,12),up=new T.Vector3(0,1,0);
+const pans=[-1,1].map(s=>{const g=new T.Group();W.add(g);const N=26,im=new T.InstancedMesh(link,brass,N*3),o=new T.Object3D();im.castShadow=true;
+ for(let k=0;k<3;k++){const a=k*Math.PI*2/3+Math.PI/6,top=new T.Vector3(Math.cos(a)*.03,-.1,Math.sin(a)*.03),end=new T.Vector3(Math.cos(a)*PR,-DP,Math.sin(a)*PR),q=new T.Quaternion().setFromUnitVectors(up,end.clone().sub(top).normalize());
+  for(let i=0;i<N;i++){o.position.lerpVectors(top,end,(i+.5)/N);o.quaternion.copy(q).multiply(new T.Quaternion().setFromAxisAngle(up,i%2*Math.PI/2));o.scale.set(.8,1.05,.8);o.updateMatrix();im.setMatrixAt(k*N+i,o.matrix)}}
+ g.add(im);const h=mesh(new T.TorusGeometry(.055,.015,8,24),brass,g);h.position.y=-.06;
+ lathe([[0,-.2],[.2,-.19],[.42,-.13],[.58,-.05],[.66,.015],[.69,.02],[.69,-.005],[.6,-.075],[.43,-.16],[.2,-.22],[0,-.23]],dull,g,-DP);
+ return{s,g,a:0,v:0,w:[]}});
+/* الأثقال */
+const weight=()=>{const g=new T.Group();lathe([[0,0],[.13,0],[.14,.02],[.13,.22],[.1,.25],[.04,.27],[.035,.31],[.06,.34],[.05,.39],[0,.4]],brass,g);return g};
+const add=(p,drop)=>{if(p.w.length>2){p.w.forEach(w=>p.g.remove(w.o));p.w=[];return}const i=p.w.length,o=weight();const y=-DP-.185+(i?.035:0);o.position.set([0,.29,-.28][i],drop?y+1.15:y,[.1,-.06,-.1][i]);p.g.add(o);p.w.push({o,y,vy:0,on:!drop})};
+let th=0,tv=0,mx=0,yaw=-.3,last=0,run=false,vis=true;
+const step=dt=>{const load=p=>p.w.filter(w=>w.on).length,tgt=Math.max(-.3,Math.min(.3,(load(pans[0])-load(pans[1]))*.15))-mx*.035;
+ const acc=(tgt-th)*9-tv*1.25;tv+=acc*dt;th+=tv*dt;
+ pans.forEach(p=>{p.v+=(-11*p.a-.9*p.v-p.s*acc*.16)*dt;p.a+=p.v*dt;
+  p.w.forEach(w=>{if(!w.on){w.vy-=7*dt;w.o.position.y+=w.vy*dt;if(w.o.position.y<=w.y){w.o.position.y=w.y;w.on=true;tv+=-p.s*.35;p.v+=.12}}})})};
+const place=()=>{beam.rotation.z=th;pans.forEach(p=>{const x=p.s*L,y=-.13-.06;p.g.position.set(x*Math.cos(th)-y*Math.sin(th),H+x*Math.sin(th)+y*Math.cos(th),0);p.g.rotation.z=p.a});
+ yaw+=((-.3+mx*.22-Math.min(1,scrollY/innerHeight)*.5)-yaw)*.06;W.rotation.y=yaw;R.render(S,C)};
+const fit=()=>{const w=stage.clientWidth,h=stage.clientHeight;if(!w||!h)return;R.setSize(w,h,false);C.aspect=w/h;const t=Math.tan(C.fov*Math.PI/360),d=Math.max(5.1/(2*t),4.95/(2*t*C.aspect));C.position.set(0,2.75,d);C.lookAt(0,2,0);C.clearViewOffset();C.updateProjectionMatrix();C.updateMatrixWorld();
+ /* اجعل قاعدة الميزان على خط الأرضية المرسومة خلفه */
+ const px=y=>(1-new T.Vector3(0,y,0).project(C).y)/2*h,hb=stage.closest('.hero').getBoundingClientRect(),k=Math.max(hb.width/1400,hb.height/780),line=hb.height-125*k-(stage.getBoundingClientRect().top-hb.top)+26;
+ C.setViewOffset(w,h,0,Math.min(px(0)-line,px(4.15)-10),w,h);place()};
+const loop=t=>{if(!run)return;const dt=Math.min(.033,(t-last)/1000||.016);last=t;for(let i=0;i<3;i++)step(dt/3);place();requestAnimationFrame(loop)};
+const go=()=>{const on=!still&&vis&&!document.hidden;if(on&&!run){run=true;last=performance.now();requestAnimationFrame(loop)}else if(!on)run=false};
+const ro=new ResizeObserver(fit);ro.observe(stage);
+const io=new IntersectionObserver(e=>{vis=e[0].isIntersecting;go()});io.observe(stage);document.addEventListener('visibilitychange',go);
+const at=e=>{const r=cv.getBoundingClientRect();return(e.clientX-r.left)/r.width*2-1};
+if(matchMedia('(hover:hover)').matches){cv.addEventListener('pointermove',e=>mx=at(e));cv.addEventListener('pointerleave',()=>mx=0)}
+const settle=()=>{for(let i=0;i<3000;i++)step(.01);place()};
+cv.addEventListener('click',e=>{add(pans[at(e)<0?0:1],!still);if(still)settle()});
+document.body.classList.add('ready');document.getElementById('hint').hidden=false;
+if(still){pans.forEach(p=>add(p));settle()}else{add(pans[0]);th=.15;setTimeout(()=>add(pans[1],1),1300)}
+fit();go();
+}catch(e){document.body.classList.remove('ready');document.getElementById('gl').style.display='none';document.getElementById('hint').hidden=true}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
